@@ -1,4 +1,4 @@
-package com.company.booking.model.dto;
+package com.company.booking.model.dto.room;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -7,7 +7,8 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @NoArgsConstructor
 @Data
-public class UpdateUser {
+public class RoomRs {
+    private Long id;
     private String name;
-    private String email;
+    private Integer capacity;
 }

@@ -1,4 +1,4 @@
-package com.company.booking.model.dto;
+package com.company.booking.model.dto.user;
 
 import jakarta.validation.constraints.NotNull;
 

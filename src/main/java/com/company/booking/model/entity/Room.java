@@ -22,8 +22,13 @@ public class Room {
     private String name;
     private String description;
     private Integer capacity;
-    @Enumerated(EnumType.STRING)
-    private Status status;
 
     private Instant createdAt;
+
+    public Room (String name, String description, Integer capacity) {
+        this.name = name;
+        this.description = description;
+        this.capacity = capacity;
+        this.createdAt = Instant.now();
+    }
 }

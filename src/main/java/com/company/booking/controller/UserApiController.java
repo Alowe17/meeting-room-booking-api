@@ -1,9 +1,9 @@
 package com.company.booking.controller;
 
-import com.company.booking.model.dto.CreateUserRq;
-import com.company.booking.model.dto.FullUserRs;
-import com.company.booking.model.dto.UpdateUser;
-import com.company.booking.model.dto.UserRs;
+import com.company.booking.model.dto.user.CreateUserRq;
+import com.company.booking.model.dto.user.FullUserRs;
+import com.company.booking.model.dto.user.UpdateUser;
+import com.company.booking.model.dto.user.UserRs;
 import com.company.booking.service.UserService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
